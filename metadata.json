@@ -1,0 +1,5 @@
+{
+  "name": "舟边的工作流迅捷版",
+  "description": "A node-based creative writing workflow powered by Gemini. Transforms simple ideas into professional scripts, storyboards, and dialogue lists using a visual node graph interface.",
+  "requestFramePermissions": []
+}
